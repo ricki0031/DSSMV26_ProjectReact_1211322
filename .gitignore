@@ -1,0 +1,11 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Node & React Native
+node_modules/
+.env
+.env.local
+
+# Android local config
+**/android/local.properties
